@@ -11,7 +11,7 @@ public class MoMoWalletTest{
         //first withdrawal from wallet1 with correct pin.
           wallet1.withdraw(300, "1234");
           //attempting to transfer to wallet2.
-          wallet1.transfer(wallet2, 200, "1234");
+          wallet1.transfer(wallet2, 200, "1234");  
           //attempting to withdraw more than current balance.
           wallet1.withdraw(600,"1234");
 
