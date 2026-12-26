@@ -203,5 +203,5 @@ SmsNotification and EmailNotification implement it because they support scheduli
 
 - **Notification:** Defines what a notification is.
 - **Schedulable:** Defines what a notification can do.
-###     THE USEE OF AI.
+###     THE USE OF AI.
 The instruction from the word dicripiton was given to an AI chatbot to seek clearer and deeper understand. To Chat was told not to derictly give the aswers of the question to me but to guide my decision making toward acheiving what the questions demanded, The chat bot took the role of a senior developer and i a junior and if i didn't understand the way to solve the question i was open to ask for more simpler explanation to the concept being tested in the question. A higher percentage of the work was done by me, and small percentage was only assited by the AI chat bot.
